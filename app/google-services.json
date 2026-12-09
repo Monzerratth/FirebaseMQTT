@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "23468151728",
+    "project_id": "inebtariosqlite",
+    "storage_bucket": "inebtariosqlite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23468151728:android:25e8430a6e1415b79fbc75",
+        "android_client_info": {
+          "package_name": "com.example.sqlite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnAQM5m3xClWqCd5Q0XaTgri8Ac8kNElE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

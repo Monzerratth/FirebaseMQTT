@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="COMUNICACIÓN MQTT"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#263238"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:id="@+id/txtEstadoMqtt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estado: Desconectado"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#C62828"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/btnConectarMqtt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Conectar al servidor MQTT"/>
+
+        <EditText
+            android:id="@+id/edtMensajeMqtt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Escribe un mensaje"
+            android:inputType="textCapSentences"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/btnEnviarMqtt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enviar mensaje"
+            android:enabled="false"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnDesconectarMqtt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Desconectar"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MENSAJES RECIBIDOS Y ENVIADOS"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#263238"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:id="@+id/txtMensajesMqtt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aquí aparecerán los mensajes."
+            android:textColor="#333333"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
